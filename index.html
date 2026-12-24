@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RJ Tube</title>
+<style>
+:root{--bg:#0d1118;--panel:#151c27;--panel2:#1b2635;--line:#263447;--text:#edf4ff;--muted:#9aabc0;--blue:#2589ff;--blue2:#0866d8;--hover:#202d3d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit;border:0}.top{height:66px;position:sticky;top:0;z-index:5;background:#0d1118ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;padding:0 22px}.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:850;letter-spacing:-.8px;white-space:nowrap}.logo{width:35px;height:25px;border-radius:8px;background:linear-gradient(135deg,#42a5ff,#0866d8);display:grid;place-items:center;box-shadow:0 5px 20px #0878ed55}.logo:after{content:"";border-left:9px solid white;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:3px}.search{display:flex;max-width:680px;flex:1;margin:auto}.search input{height:42px;min-width:0;flex:1;background:#101722;border:1px solid #34465c;border-radius:22px 0 0 22px;padding:0 18px;color:var(--text);outline:none}.search input:focus{border-color:var(--blue)}.search button{width:62px;background:#1b2c40;border:1px solid #34465c;border-left:0;border-radius:0 22px 22px 0}.top-actions{display:flex;gap:8px}.iconbtn,.pill{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:9px 13px}.iconbtn:hover,.pill:hover{background:var(--hover)}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:calc(100vh - 66px)}aside{padding:18px 12px;border-right:1px solid var(--line);position:sticky;top:66px;height:calc(100vh - 66px);overflow:auto}.navlabel{color:var(--muted);font-size:11px;font-weight:800;letter-spacing:1.2px;padding:18px 12px 8px}.nav{width:100%;display:flex;align-items:center;gap:14px;padding:12px;border-radius:10px;background:transparent;text-align:left;margin:2px 0}.nav:hover,.nav.active{background:#172a40}.nav.active{color:#72b8ff;font-weight:750}.nav .ico{width:20px;text-align:center;font-size:17px}.api-status{margin:20px 6px 0;padding:12px;background:#111c29;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:12px}.api-status strong{color:var(--text);display:block;margin-bottom:5px}.main{padding:24px clamp(16px,3vw,42px) 60px;min-width:0}.chips{display:flex;gap:9px;overflow:auto;padding:0 0 22px;scrollbar-width:none}.chip{white-space:nowrap;border-radius:8px;background:#1a2431;padding:8px 14px;color:#d6e4f6}.chip.active,.chip:hover{background:#dceeff;color:#102238}.heading{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:8px 0 18px}.heading h1{font-size:25px;letter-spacing:-.7px;margin:0}.heading p{color:var(--muted);margin:4px 0 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:25px 17px}.video{min-width:0;cursor:pointer}.thumb{aspect-ratio:16/9;position:relative;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#182a40,#101722);border:1px solid #27384b}.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}.video:hover .thumb img{transform:scale(1.035)}.duration{position:absolute;bottom:8px;right:8px;background:#05080cdd;border-radius:5px;padding:2px 6px;font-size:11px;font-weight:700}.vmeta{display:flex;gap:11px;padding-top:11px}.avatar{width:37px;height:37px;border-radius:50%;object-fit:cover;background:#23364d;flex:none}.vtitle{font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.channel,.stats{color:var(--muted);font-size:12px;margin-top:5px}.empty{border:1px dashed #34465c;border-radius:16px;padding:40px 20px;text-align:center;color:var(--muted)}.empty b{display:block;color:var(--text);font-size:18px;margin-bottom:8px}.watch{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px}.player{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}.player iframe{width:100%;height:100%;border:0}.watch h2{font-size:21px;line-height:1.35;margin:14px 0 8px}.watchrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:15px}.watchrow .grow{flex:1}.channelbox{display:flex;align-items:center;gap:10px}.channelbox b{display:block}.desc{background:var(--panel);border-radius:12px;padding:14px;margin-top:15px;white-space:pre-wrap;color:#c5d3e4}.related .video{margin-bottom:17px}.related .thumb{border-radius:9px}.related .vmeta{padding-top:7px}.related .avatar{display:none}.related .grid{display:block}.back{margin-bottom:14px}.modalbg{position:fixed;inset:0;background:#0009;z-index:10;display:none;place-items:center;padding:20px}.modalbg.show{display:grid}.modal{width:min(520px,100%);background:#172231;border:1px solid #34465c;border-radius:18px;padding:23px;box-shadow:0 25px 80px #0009}.modal h2{margin:0 0 8px}.modal p{color:var(--muted)}.modal input{width:100%;background:#0e1621;border:1px solid #3a4c62;border-radius:9px;padding:12px;color:white;margin:8px 0 14px}.primary{background:var(--blue);color:white;border-radius:9px;padding:10px 16px;font-weight:750}.secondary{background:#24364b;border-radius:9px;padding:10px 14px}.modalfoot{display:flex;justify-content:flex-end;gap:9px}.small{font-size:12px;color:var(--muted)}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#e8f3ff;color:#102238;padding:11px 18px;border-radius:12px;box-shadow:0 8px 30px #0007;display:none;z-index:20}.toast.show{display:block}
+@media(max-width:900px){.layout{grid-template-columns:74px minmax(0,1fr)}aside{padding:15px 8px}.nav{justify-content:center;padding:13px 4px}.nav span:not(.ico),.navlabel,.api-status{display:none}.watch{grid-template-columns:1fr}.related .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.related .avatar{display:block}}
+@media(max-width:600px){.top{height:58px;padding:0 10px;gap:10px}.brand{font-size:17px}.logo{width:29px;height:22px}.top-actions .pill{display:none}.layout{grid-template-columns:1fr}.layout aside{position:fixed;z-index:6;top:auto;bottom:0;left:0;right:0;height:60px;background:#101722;border-right:0;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:5px}.nav{margin:0;width:auto;flex:1}.nav .ico{font-size:19px}.main{padding:18px 13px 80px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}.vmeta{gap:7px}.avatar{width:30px;height:30px}.vtitle{font-size:12px}.channel,.stats{font-size:10px}.heading h1{font-size:21px}.search input{height:38px}.search button{width:43px}.top-actions{display:none}}
+</style>
+
+<style>
+/* RJ Tube Mobile-only layout */
+@media (min-width: 601px) {
+  body::before{content:"RJ Tube is designed for phones. Open this page on your iPhone or Android device.";position:fixed;inset:0;z-index:9999;background:#0d1118;color:#edf4ff;display:grid;place-items:center;text-align:center;padding:32px;font-size:22px;font-weight:750}
+}
+@media (max-width: 600px) {
+  html,body{width:100%;min-height:100%;overflow-x:hidden}
+  .top{height:58px;padding:0 12px;gap:9px;position:sticky}
+  .brand{font-size:18px;gap:8px}
+  .top-actions{display:none}
+  .search{margin:0 0 0 auto;max-width:none}
+  .search input{font-size:13px;padding:0 12px;min-width:0}
+  .search button{width:42px}
+  .layout{display:block;min-height:calc(100dvh - 58px)}
+  .layout aside{position:fixed;z-index:20;left:0;right:0;bottom:0;top:auto;height:calc(62px + env(safe-area-inset-bottom));padding:5px 4px env(safe-area-inset-bottom);display:flex;align-items:center;justify-content:space-around;background:#111a27f5;border-top:1px solid #2a3b50;border-right:0;backdrop-filter:blur(16px)}
+  .nav{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;flex:1;height:51px;margin:0;padding:4px 1px;font-size:10px;border-radius:8px}
+  .nav .ico{font-size:19px;width:auto;line-height:22px}
+  .nav span:not(.ico){display:block}
+  .navlabel,.api-status{display:none}
+  .main{padding:16px 12px calc(85px + env(safe-area-inset-bottom))}
+  .chips{padding-bottom:17px;gap:7px}
+  .chip{font-size:12px;padding:8px 12px}
+  .heading{margin:4px 0 15px}
+  .heading h1{font-size:21px}
+  .grid{grid-template-columns:1fr;gap:20px}
+  .thumb{border-radius:11px}
+  .vmeta{gap:10px;padding-top:9px}
+  .avatar{width:35px;height:35px}
+  .vtitle{font-size:14px}
+  .channel,.stats{font-size:11px}
+  .watch{display:block}
+  .watch h2{font-size:18px}
+  .watchrow{gap:9px}
+  .watchrow .grow{display:none}
+  .watchrow .primary,.watchrow .secondary{font-size:12px;padding:9px 11px}
+  .channelbox{flex:1;min-width:140px}
+  .desc{font-size:13px;line-height:1.5}
+  .related{margin-top:24px}
+  .related .grid{display:grid;grid-template-columns:1fr}
+  .related .avatar{display:block}
+  .modal{padding:19px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span>RJ Tube</div>
+  <form class="search" id="searchForm"><input id="searchInput" placeholder="Search videos, creators and more" autocomplete="off"><button aria-label="Search">⌕</button></form>
+  <div class="top-actions"><button class="pill" id="keyBtn">⚙ API setup</button></div>
+</header>
+<div class="layout">
+<aside>
+  <button class="nav active" data-page="home"><span class="ico">⌂</span><span>Home</span></button>
+  <button class="nav" data-page="trending"><span class="ico">🔥</span><span>Trending</span></button>
+  <button class="nav" data-page="subscriptions"><span class="ico">▣</span><span>Subscriptions</span></button>
+  <div class="navlabel">YOU</div>
+  <button class="nav" data-page="history"><span class="ico">◷</span><span>History</span></button>
+  <button class="nav" data-page="later"><span class="ico">◴</span><span>Watch later</span></button>
+  <div class="api-status"><strong>RJ Tube connection</strong><span id="apiStatus">Add an API key to load YouTube videos.</span></div>
+</aside>
+<main class="main" id="main">
+  <div class="chips" id="chips"></div>
+  <div class="heading"><div><h1 id="pageTitle">Recommended</h1><p id="pageSub">Your next video is waiting.</p></div></div>
+  <section class="grid" id="videoGrid"></section>
+</main>
+</div>
+<div class="modalbg" id="modalBg"><div class="modal"><h2>Connect YouTube</h2><p>Paste a YouTube Data API v3 key to enable real search, trending videos and creator/channel discovery. Your key is saved only in this browser.</p><input id="apiKeyInput" type="password" placeholder="YouTube Data API key"><p class="small">Get a key in Google Cloud Console by enabling “YouTube Data API v3”. Never publish this file with a private key embedded in it.</p><div class="modalfoot"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="saveKey">Save key</button></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s);
+const state={key:localStorage.getItem('rjtube_key')||'',page:'home',category:'All',videos:[],current:null,subscriptions:JSON.parse(localStorage.getItem('rjtube_subs')||'[]'),later:JSON.parse(localStorage.getItem('rjtube_later')||'[]'),history:JSON.parse(localStorage.getItem('rjtube_history')||'[]')};
+const categories=['All','Gaming','Motorsport','Technology','Music','Live','Recently uploaded','Comedy','Science'];
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(s){const t=$('#toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
+function persist(){localStorage.setItem('rjtube_subs',JSON.stringify(state.subscriptions));localStorage.setItem('rjtube_later',JSON.stringify(state.later));localStorage.setItem('rjtube_history',JSON.stringify(state.history))}
+function setStatus(){ $('#apiStatus').textContent=state.key?'API key saved • ready to search':'Add an API key to load YouTube videos.'}
+function chips(){ $('#chips').innerHTML=categories.map(c=>`<button class="chip ${state.category===c?'active':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');}
+async function api(path,params={}){if(!state.key){openModal();throw Error('Add your YouTube API key first.')}const u=new URL('https://www.googleapis.com/youtube/v3/'+path);Object.entries({...params,key:state.key}).forEach(([k,v])=>u.searchParams.set(k,v));const r=await fetch(u);const j=await r.json();if(!r.ok)throw Error(j.error?.message||'YouTube API request failed');return j}
+function normalise(items){return items.map(x=>{const s=x.snippet||{},id=typeof x.id==='string'?x.id:(x.id?.videoId||x.id?.playlistId||'');return{id,title:s.title||'Untitled video',channel:s.channelTitle||'YouTube creator',channelId:s.channelId||'',description:s.description||'',thumb:s.thumbnails?.medium?.url||s.thumbnails?.high?.url||s.thumbnails?.default?.url||'',published:s.publishedAt||'',views:x.statistics?.viewCount||'',videoId:id,avatar:''}}).filter(x=>x.videoId)}
+function fmt(n){if(!n)return '';n=Number(n);return n>=1e9?(n/1e9).toFixed(1)+'B views':n>=1e6?(n/1e6).toFixed(1)+'M views':n>=1e3?(n/1e3).toFixed(1)+'K views':n+' views'}
+function videoCard(v){return `<article class="video" data-video="${esc(v.videoId)}"><div class="thumb"><img loading="lazy" src="${esc(v.thumb)}" alt=""><span class="duration">▶ WATCH</span></div><div class="vmeta"><img class="avatar" src="${esc(v.avatar||'https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144.png')}" alt=""><div><div class="vtitle">${esc(v.title)}</div><div class="channel">${esc(v.channel)}</div><div class="stats">${fmt(v.views)}${v.published?' · '+new Date(v.published).toLocaleDateString():''}</div></div></div></article>`}
+function renderVideos(videos,emptyTitle='Nothing here yet',emptyText='Try searching for a video or connect your YouTube API key.'){const g=$('#videoGrid');g.innerHTML=videos.length?videos.map(videoCard).join(''):`<div class="empty" style="grid-column:1/-1"><b>${esc(emptyTitle)}</b>${esc(emptyText)}</div>`;g.querySelectorAll('[data-video]').forEach(el=>el.onclick=()=>watch(videos.find(v=>v.videoId===el.dataset.video)))}
+async function loadHome(){state.page='home';$('#pageTitle').textContent='Recommended';$('#pageSub').textContent='Popular videos from across YouTube';chips();try{const p=state.category==='All'?'':state.category;let j;if(state.category==='All'||state.category==='Trending')j=await api('videos',{part:'snippet,statistics',chart:'mostPopular',regionCode:'US',maxResults:24});else j=await api('search',{part:'snippet',type:'video',q:p,maxResults:24,order:'relevance'});state.videos=normalise(j.items||[]);if(state.category==='All'||state.category==='Trending'){state.videos=state.videos.map((v,i)=>({...v,views:j.items[i]?.statistics?.viewCount||''}))}renderVideos(state.videos)}catch(e){renderVideos([], 'Welcome to RJ Tube',e.message+' Use ⚙ API setup to connect YouTube.')}}
+async function search(q){if(!q.trim())return;state.page='search';$('#pageTitle').textContent='Results for “'+q+'”';$('#pageSub').textContent='YouTube search';$('#chips').innerHTML='';try{const j=await api('search',{part:'snippet',type:'video',q,maxResults:30,order:'relevance'});state.videos=normalise(j.items||[]);renderVideos(state.videos,'No results','Try another search.')}catch(e){renderVideos([], 'Search unavailable',e.message)}}
+async function watch(v){if(!v)return;state.current=v;state.history=[v,...state.history.filter(x=>x.videoId!==v.videoId)].slice(0,100);persist();$('#chips').innerHTML='';$('#pageTitle').textContent='';$('#pageSub').textContent='';$('#videoGrid').innerHTML=`<button class="secondary back" id="backBtn">← Back</button><div class="watch"><div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.videoId)}?autoplay=1&rel=0" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h2>${esc(v.title)}</h2><div class="watchrow"><div class="channelbox"><img class="avatar" src="${esc(v.avatar||'https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144.png')}"><div><b>${esc(v.channel)}</b><span class="small">YouTube creator</span></div></div><button class="primary" id="subBtn">${state.subscriptions.some(x=>x.channelId===v.channelId)?'Subscribed ✓':'Subscribe'}</button><span class="grow"></span><button class="secondary" id="laterBtn">${state.later.some(x=>x.videoId===v.videoId)?'✓ Saved':'＋ Watch later'}</button></div><div class="desc">${esc(v.description||'No description available.')}</div></div><div class="related"><h3>More to watch</h3><div class="grid" id="relatedGrid">${state.videos.filter(x=>x.videoId!==v.videoId).slice(0,8).map(videoCard).join('')}</div></div></div>`;
+$('#backBtn').onclick=()=>showPage('home');$('#subBtn').onclick=()=>{const i=state.subscriptions.findIndex(x=>x.channelId===v.channelId);if(i>=0)state.subscriptions.splice(i,1);else state.subscriptions.push({channelId:v.channelId,channel:v.channel});persist();$('#subBtn').textContent=i>=0?'Subscribe':'Subscribed ✓';toast(i>=0?'Unsubscribed':'Subscribed locally')};$('#laterBtn').onclick=()=>{const i=state.later.findIndex(x=>x.videoId===v.videoId);if(i>=0)state.later.splice(i,1);else state.later.unshift(v);persist();$('#laterBtn').textContent=i>=0?'＋ Watch later':'✓ Saved';toast(i>=0?'Removed from Watch later':'Saved to Watch later')};$('#relatedGrid')?.querySelectorAll('[data-video]').forEach(el=>el.onclick=()=>watch(state.videos.find(x=>x.videoId===el.dataset.video)))}
+async function showPage(page){state.page=page;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===page));if(page==='home'||page==='trending'){state.category=page==='trending'?'Trending':'All';await loadHome();return}$('#chips').innerHTML='';const titles={subscriptions:'Subscriptions',history:'History',later:'Watch later'};$('#pageTitle').textContent=titles[page]||page;$('#pageSub').textContent=page==='subscriptions'?'Videos from creators you follow in RJ Tube':'Your saved videos';if(page==='subscriptions'){if(!state.subscriptions.length){renderVideos([],'No subscriptions yet','Subscribe to creators from a video page.');return}try{const all=[];for(const s of state.subscriptions){const j=await api('search',{part:'snippet',channelId:s.channelId,type:'video',order:'date',maxResults:5});all.push(...normalise(j.items||[]))}state.videos=all;renderVideos(all)}catch(e){renderVideos([],'Could not load subscriptions',e.message)}}else{const list=page==='history'?state.history:state.later;state.videos=list;renderVideos(list,page==='history'?'No watch history':'Watch later is empty',page==='history'?'Videos you play will appear here.':'Save videos to find them again.')}} 
+function openModal(){$('#modalBg').classList.add('show');$('#apiKeyInput').value=state.key}
+$('#keyBtn').onclick=openModal;$('#cancelModal').onclick=()=>$('#modalBg').classList.remove('show');$('#saveKey').onclick=()=>{state.key=$('#apiKeyInput').value.trim();localStorage.setItem('rjtube_key',state.key);$('#modalBg').classList.remove('show');setStatus();toast('API key saved');loadHome()};
+$('#searchForm').onsubmit=e=>{e.preventDefault();search($('#searchInput').value)};
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+$('#chips').onclick=e=>{const b=e.target.closest('[data-cat]');if(b){state.category=b.dataset.cat;loadHome()}};
+setStatus();chips();if(state.key)loadHome();else renderVideos([],'Welcome to RJ Tube','Your custom YouTube experience. Add your YouTube API key using ⚙ API setup to load real videos.');
+</script>
+</body></html>
